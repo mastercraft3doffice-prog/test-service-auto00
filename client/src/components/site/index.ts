@@ -1,0 +1,11 @@
+export { About } from "./About";
+export { Benefits } from "./Benefits";
+export { Contact } from "./Contact";
+export { CTA } from "./CTA";
+export { FAQ } from "./FAQ";
+export { Footer } from "./Footer";
+export { Gallery } from "./Gallery";
+export { Header } from "./Header";
+export { Hero } from "./Hero";
+export { Services } from "./Services";
+export { Testimonials } from "./Testimonials";
